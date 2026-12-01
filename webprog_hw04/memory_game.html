@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assignment 04 - Memory Matching Game</title>
+
+    <!-- Shared CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- JavaScript files -->
+    <script src="leaderboard.js" defer></script>
+    <script src="memory.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Memory Matching Game</h1>
+        <p>Remember the pictures and match all the identical pairs!</p>
+    </header>
+
+    <main>
+
+        <!-- Game instructions and settings -->
+        <section class="game-container">
+
+            <h2>Game Setup</h2>
+
+            <p>
+                Memorize the pictures before they flip over.
+                Find all matching pairs before time runs out!
+            </p>
+
+            <div class="memory-settings">
+
+                <!-- Difficulty selection -->
+                <div>
+                    <label for="difficulty">Difficulty:</label>
+
+                    <select id="difficulty">
+                        <option value="easy">Easy (3 seconds)</option>
+                        <option value="medium">Medium (5 seconds)</option>
+                        <option value="hard">Hard (8 seconds)</option>
+                    </select>
+                </div>
+
+                <!-- Number of pairs -->
+                <div>
+                    <label for="pair-count">Number of Pairs:</label>
+
+                    <select id="pair-count">
+                        <option value="8">8 Pairs</option>
+                        <option value="10">10 Pairs</option>
+                        <option value="12">12 Pairs</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- Start game button -->
+            <button type="button" id="start-game">
+                Start Game
+            </button>
+
+            <!-- Game status -->
+            <div id="game-message" role="status" aria-live="polite">
+                Select your settings and start the game!
+            </div>
+
+            <!-- Game statistics -->
+            <div class="game-stats">
+
+                <div class="stat-box">
+                    <h3>Time Left</h3>
+                    <p id="time-left">120</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Current Score</h3>
+                    <p id="current-score">100</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Matched Pairs</h3>
+                    <p id="matched-pairs">0 / 8</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Attempts</h3>
+                    <p id="attempts">0</p>
+                </div>
+
+            </div>
+
+            <!-- Overtime information -->
+            <div class="stat-box">
+                <h3>Overtime</h3>
+                <p id="overtime">0</p>
+            </div>
+
+            <!-- Memory card board -->
+            <div
+                id="memory-board"
+                class="memory-board"
+                aria-label="Memory matching game cards"
+            >
+                <!-- JavaScript creates the cards here -->
+            </div>
+
+        </section>
+
+
+        <!-- Leaderboard -->
+        <section class="leaderboard">
+
+            <h2>Top Five Leaderboard</h2>
+
+            <p>Highest memory game scores</p>
+
+            <ol id="leaderboard-list">
+                <li>No scores saved yet.</li>
+            </ol>
+
+        </section>
+
+
+        <!-- Navigation -->
+        <nav class="game-navigation">
+
+            <h2>Other Games</h2>
+
+            <a href="index.html">
+                Return to Number Guessing Game (Part A)
+            </a>
+
+        </nav>
+
+    </main>
+
+
+    <footer>
+        <p>CSC 4370 - Web Programming | Assignment 04</p>
+    </footer>
+
+</body>
+
+</html>
